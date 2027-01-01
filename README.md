@@ -53,6 +53,7 @@ A curated list of startup readings
 
 ### Resources
 - [Product Hunt](http://www.producthunt.com/)
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [Hacker News](https://news.ycombinator.com/)
 - [Reddit /r/startups](http://www.reddit.com/r/startups)
 - [Reddit /r/entrepreneurs](http://www.reddit.com/r/entrepreneur)
