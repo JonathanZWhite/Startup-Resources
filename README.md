@@ -26,6 +26,7 @@ A curated list of startup readings
 - [How This Founder Turned Slow Burn Rate into a Big Exit](http://firstround.com/review/This-Founder-Turned-a-Slow-Burn-Rate-into-a-Big-Exit/)
 - [The Top 5 Reasons You Suck at Making Rational Decisions](http://conversionxl.com/top-5-reasons-suck-making-rational-decisions/)
 - [The Illusion of Product/Market Fit for SaaS Companies](http://feld.com/archives/2015/01/illusion-product-market-fit-saas-companies.html)
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ### Monetization
 - [When should you turn on revenue with your startup](http://calacanis.com/2015/02/07/when-should-you-turn-on-revenue-with-your-startup/)
