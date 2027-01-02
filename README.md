@@ -53,6 +53,7 @@ A curated list of startup readings
 
 ### Resources
 - [Product Hunt](http://www.producthunt.com/)
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for agencies with wholesale pricing and free vendor listings
 - [Hacker News](https://news.ycombinator.com/)
 - [Reddit /r/startups](http://www.reddit.com/r/startups)
 - [Reddit /r/entrepreneurs](http://www.reddit.com/r/entrepreneur)
